@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/*
+data/bronze/*
+data/silver/*
+data/gold/*
+checkpoints/*
+*.duckdb
+.idea/
+.vscode/
+.env.example

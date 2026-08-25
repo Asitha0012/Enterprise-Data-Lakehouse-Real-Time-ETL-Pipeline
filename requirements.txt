@@ -1,0 +1,8 @@
+pandas==2.3.2
+pyarrow==21.0.0
+pyspark==4.2.0
+duckdb==1.5.5
+kafka-python-ng==2.2.3
+psycopg[binary]==3.2.9
+boto3==1.40.12
+python-dotenv==1.1.1

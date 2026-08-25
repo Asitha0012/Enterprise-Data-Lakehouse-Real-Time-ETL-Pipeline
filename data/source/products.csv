@@ -1,0 +1,9 @@
+product_id,product_name,category,standard_price
+P1001,Laptop,Electronics,245000.0
+P1002,Headphones,Electronics,18500.0
+P1003,Rice 5kg,Grocery,2350.0
+P1004,Coffee 500g,Grocery,2100.0
+P1005,Blender,Home,18900.0
+P1006,T-Shirt,Fashion,4200.0
+P1007,Running Shoes,Fashion,16500.0
+P1008,Backpack,Fashion,7600.0
